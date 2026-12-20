@@ -1,5 +1,5 @@
 ---
-name: lucid-code-review
+name: visuals
 description: Review code with visual maps, plain-English explanations, and evidence-linked findings.
 ---
 
